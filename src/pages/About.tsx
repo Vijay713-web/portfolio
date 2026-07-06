@@ -469,11 +469,11 @@ export default function About() {
                         </div>
                         <div class="contact-item">
                             <span class="contact-icon">🆆</span>
-                            <a href="https://prince-singh-rouge.vercel.app/" target="_blank">Portfolio Website</a>
+                            <a href="https://portfolio-chi-ashen-57.vercel.app/" target="_blank">Portfolio Website</a>
                         </div>
                         <div class="contact-item">
                             <span class="contact-icon">⛆</span>
-                            <a href="https://github.com/vijay713-web" target="_blank">vijay713-web</a>
+                            <a href="https://github.com/Vijay713-web/portfolio.git" target="_blank">vijay713-web</a>
                         </div>
                     </div>
                 </div>
@@ -805,7 +805,7 @@ export default function About() {
                 space-y-6
               "
             >
-             
+             <p> Hello, I'm Vijay krishna , Currently pursuing my Bachelor's degree in Computer Science and Engineering final year . </p>
 
               <p>
                 Now, coding is something I genuinely enjoy. I like learning
